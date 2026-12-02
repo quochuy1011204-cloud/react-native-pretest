@@ -19,7 +19,8 @@ Em thực hiện ứng dụng Ghi nhớ nhanh bằng React Native trên Expo Sna
 - useState
 
 ## 4. Hình ảnh ứng dụng
-<img width="306" height="634" alt="image" src="https://github.com/user-attachments/assets/9621a3b9-ab0a-4963-bcb0-20ebe4383b45" />
+<img width="299" height="334" alt="image" src="https://github.com/user-attachments/assets/9eeb23f6-dbba-4c70-8b4b-14fbc1615aee" />
+
 
 
 ## 5. Kết quả
